@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Muhammad</title>
+    <!-- Font Plus Jakarta Sans & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-wrapper">
+            <a href="#home" class="brand">Muhammad<span>/</span>folio</a>
+
+            <div class="nav-controls">
+                <button id="themeToggle" class="icon-btn" aria-label="Ganti Tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="menuToggle" class="icon-btn" aria-label="Navigasi Cepat" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <nav class="nav-menu" id="navMenu" aria-label="Navigasi Cepat">
+                <span class="nav-menu-title">Navigasi Cepat</span>
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (2 KOLOM / SPLIT LAYOUT) -->
+    <section id="home" class="hero section">
+        <div class="container hero-grid">
+            <div class="hero-text reveal">
+                <span class="badge">Tersedia untuk proyek & magang</span>
+                <h1>Halo, perkenalkan saya <span>Muhammad</span></h1>
+                <p class="role-line">
+                    Fokus pada <strong class="typed-role"></strong><span class="caret">|</span>
+                </p>
+                <p class="hero-summary">
+                    Saya membangun antarmuka web yang cepat, rapi, dan mudah dipakai, mengubah ide menjadi produk digital yang fungsional.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-solid">Lihat Project</a>
+                    <a href="#footer" class="btn btn-ghost">Hubungi Saya</a>
+                </div>
+                <div class="socials">
+                    <a href="https://github.com/muhammadmadstrike-sys/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/293hmmadja/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/6289673020521" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-photo-box reveal">
+                <div class="hero-photo-tilt">
+                    <img src="img/my foto.jpeg" alt="Foto Muhammad" class="hero-photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="skills section alt-bg">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Kemampuan</span>
+                <h2>Skills &amp; Tools</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-box reveal">
+                    <div class="skill-top">
+                        <span><i class="fab fa-html5"></i> HTML5 &amp; Semantic Web</span>
+                        <strong>94%</strong>
+                    </div>
+                    <div class="meter"><div class="meter-fill" data-level="92%"></div></div>
+                </div>
+
+                <div class="skill-box reveal">
+                    <div class="skill-top">
+                        <span><i class="fab fa-css3-alt"></i> CSS3, Grid &amp; Flexbox</span>
+                        <strong>82%</strong>
+                    </div>
+                    <div class="meter"><div class="meter-fill" data-level="88%"></div></div>
+                </div>
+
+                <div class="skill-box reveal">
+                    <div class="skill-top">
+                        <span><i class="fab fa-js-square"></i> JavaScript (ES6+)</span>
+                        <strong>80%</strong>
+                    </div>
+                    <div class="meter"><div class="meter-fill" data-level="82%"></div></div>
+                </div>
+
+                <div class="skill-box reveal">
+                    <div class="skill-top">
+                        <span><i class="fab fa-figma"></i> Figma &amp; Wireframing</span>
+                        <strong>75%</strong>
+                    </div>
+                    <div class="meter"><div class="meter-fill" data-level="78%"></div></div>
+                </div>
+
+                <div class="skill-box reveal">
+                    <div class="skill-top">
+                        <span><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
+                        <strong>85%</strong>
+                    </div>
+                    <div class="meter"><div class="meter-fill" data-level="85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Karya Pilihan</span>
+                <h2>Projects</h2>
+            </div>
+
+            <!-- Tampilan Awal: Logo Pemicu Sorotan Projects -->
+            <div class="projects-trigger-wrap reveal" id="projectsTriggerWrap">
+                <button type="button" class="projects-logo-btn" id="openProjectsHighlight" aria-expanded="false" aria-controls="projectsHighlightPanel">
+                    <span class="projects-logo-ring">
+                        <span class="projects-logo-core">
+                            <i class="fas fa-layer-group"></i>
+                        </span>
+                    </span>
+                    <span class="projects-logo-label">
+                        <strong>Sorotan Projects</strong>
+                        <small>Klik logo untuk melihat 6 karya</small>
+                    </span>
+                </button>
+            </div>
+
+            <!-- Bagian Penting: 3D Carousel 6 Kartu (Muncul Setelah Logo Diklik) -->
+            <div class="projects-highlight-panel" id="projectsHighlightPanel" hidden>
+                <div class="projects-panel-top">
+                    <div class="filter-bar">
+                        <button class="filter-chip active" data-category="all">All</button>
+                        <button class="filter-chip" data-category="design">My Videos</button>
+                        <button class="filter-chip" data-category="app">My Apps</button>
+                    </div>
+                    <button type="button" class="close-projects-btn" id="closeProjectsHighlight">
+                        <i class="fas fa-times"></i> Tutup Sorotan
+                    </button>
+                </div>
+
+                <div class="projects-carousel" id="projectsCarousel">
+                    <div class="project-bars" id="projectBars"></div>
+
+                    <div class="project-stage">
+                        <button class="project-nav prev" id="projectPrev" aria-label="Project Sebelumnya">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+
+                        <div class="project-track" id="projectTrack">
+                            <!-- 1 (Sudah ada gambar & video -> Web Design) -->
+                            <article class="project-tile" data-category="design" data-video="https://drive.google.com/file/d/1yaXV3T6swy2VhUNQhXOLO_LJ2OrrmvNA/preview">
+                                <img src="img/Role-Play.png" alt="Role Play & Story">
+                                <div class="tile-body">
+                                    <h3>Role Play &amp; Story</h3>
+                                    <p>Dokumentasi hasil praktik bermain peran dengan alur cerita yang rapi dan menarik.</p>
+                                </div>
+                            </article>
+
+                            <!-- 2 (Sudah ada gambar & video -> Web Design) -->
+                            <article class="project-tile" data-category="design" data-video="https://drive.google.com/file/d/1S3Vm26Ayu1muvYby-6DFsnwSmvW5QHGu/preview">
+                                <img src="img/hlmn-quran.png" alt="Catatan Setoran & Tasmi">
+                                <div class="tile-body">
+                                    <h3>Catatan Tasmi' Juz 28</h3>
+                                    <p>Pencatat progres hafalan dan jadwal murajaah harian dengan tampilan yang ringkas.</p>
+                                </div>
+                            </article>
+
+                            <!-- 3 (Sudah ada gambar & video -> Web Design) -->
+                            <article class="project-tile" data-category="design" data-video="https://drive.google.com/file/d/1nNpt4K9V7MQz5ajo_ULx3NcAy1nR8OrH/preview">
+                                <img src="img/Callings.png" alt="Catatan Hafalan & Kaligrafi">
+                                <div class="tile-body">
+                                    <h3>calling by WA</h3>
+                                    <p>Simulasi percakapan bahasa Inggris melalui panggilan WhatsApp untuk melatih kelancaran berbicara dan pemahaman.</p>
+                                </div>
+                            </article>
+
+                            <!-- 4 (Belum ada gambar -> Web App) -->
+                            <article class="project-tile" data-category="app" data-foto="img/karya.png">
+                                <img src="img/MY.png" alt="Aplikasi Fokus & Tugas">
+                                <div class="tile-body">
+                                    <h3>Dashboard Analitik & Statistik.</h3>
+                                    <p>Tampilan antarmuka dashboard analitik untuk memantau grafik performa, data tren, dan ringkasan laporan secara visual.</p>
+                                    <div class="stack">
+                                        <span>HTML</span>
+                                        <span>CSS</span>
+                                        <span>JavaScript</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 5 (Belum ada gambar -> Web App) -->
+                            <article class="project-tile" data-category="app" data-foto="img/resep.png">
+                                <img src="img/recep.png" alt="Landing Page Studio">
+                                <div class="tile-body">
+                                    <h3>Aneka Resep Dapur</h3>
+                                    <p>Katalog dan halaman resep masakan rumahan dengan tampilan kartu visual yang rapi dan mudah dibaca.</p>
+                                    <div class="stack">
+                                        <span>HTML</span>
+                                        <span>CSS Grid</span>
+                                        <span>Figma</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 6 (Belum ada gambar -> Web App) -->
+                            <article class="project-tile" data-category="app" data-foto="img/kode.png">
+                                <img src="img/html.png" alt="Catatan Pengeluaran">
+                                <div class="tile-body">
+                                    <h3>Code. Build. Create.</h3>
+                                    <p>Halaman profil dan landing page bertema pengembangan web yang merangkum proses mengubah ide menjadi solusi digital.</p>
+                                    <div class="stack">
+                                        <span>JavaScript</span>
+                                        <span>LocalStorage</span>
+                                        <span>CSS</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <button class="project-nav next" id="projectNext" aria-label="Project Berikutnya">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. GALLERY SECTION (SOROTAN 3D CAROUSEL KOTAK) -->
+    <section id="gallery" class="gallery section alt-bg">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Sorotan &amp; Momen</span>
+                <h2>Gallery Highlights</h2>
+            </div>
+
+            <div class="story-carousel reveal" id="storyCarousel">
+                <!-- Baris Progress ala Sorotan IG -->
+                <div class="story-bars" id="storyBars"></div>
+
+                <!-- Panggung 3D Kartu Kotak -->
+                <div class="story-stage">
+                    <button class="story-nav prev" id="storyPrev" aria-label="Sebelumnya">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+
+                    <div class="story-track" id="storyTrack">
+                        <!-- Slide 1 -->
+                        <div class="story-card" data-index="0">
+                            <div class="story-top">
+                                <img src="img/my foto.jpeg" alt="Muhammad" class="story-avatar">
+                                <div>
+                                    <strong>Muhammad</strong>
+                                    <small>Suatu penyesalan</small>
+                                </div>
+                            </div>
+                            <img src="img/my foto.jpeg" alt="Workspace Setup" class="story-media">
+                            <div class="story-caption">
+                                <h4>Waktu &amp; Momen</h4>
+                                <p>Dimana ini akan menjadi masa lalu yang selalu diingat.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="story-card" data-index="1">
+                            <div class="story-top">
+                                <img src="img/my foto.jpeg" alt="Muhammad" class="story-avatar">
+                                <div>
+                                    <strong>Muhammad</strong>
+                                    <small>Sertifikasi</small>
+                                </div>
+                            </div>
+                            <img src="img/SERTIFIKAT.png" alt="UI Design" class="story-media">
+                            <div class="story-caption">
+                                <h4>Usahaku</h4>
+                                <p>Memulai perjalanan karier di bidang teknologi.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="story-card" data-index="2">
+                            <div class="story-top">
+                                <img src="img/my foto.jpeg" alt="Muhammad" class="story-avatar">
+                                <div>
+                                    <strong>Muhammad</strong>
+                                    <small>My Journey</small>
+                                </div>
+                            </div>
+                            <img src="img/foto.jpeg" alt="Frontend Build" class="story-media">
+                            <div class="story-caption">
+                                <h4>Kenangan</h4>
+                                <p>Ini akan menjadi kenangan yang tak terlupakan.</p>
+                            </div>
+                        </div>
+
+                        <!-- Slide 4 -->
+                        <div class="story-card" data-index="3">
+                            <div class="story-top">
+                                <img src="img/my foto.jpeg" alt="Muhammad" class="story-avatar">
+                                <div>
+                                    <strong>Muhammad</strong>
+                                    <small>Kenangan Halaqoh</small>
+                                </div>
+                            </div>
+                            <img src="img/halaqoh.png" alt="Git & Deploy" class="story-media">
+                            <div class="story-caption">
+                                <h4>Suatu momen &amp; Dengan Musyrif</h4>
+                                <p>Momen yang akan menjadi kenangan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="story-nav next" id="storyNext" aria-label="Berikutnya">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ABOUT SECTION -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow">Profil Singkat</span>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-photo-col reveal">
+                    <img src="img/my foto.jpeg" alt="Foto Muhammad" class="avatar">
+                    <div class="mini-grid">
+                        <div class="mini-card">
+                            <small>Lokasi</small>
+                            <strong>Surabaya</strong>
+                        </div>
+                        <div class="mini-card">
+                            <small>Bidang</small>
+                            <strong>Developer web </strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-info-col reveal">
+                    <h3>Tentang aku</h3>
+                    <p>
+                        Menjalani pendidikan pondok dengan fokus IT dan hafalan, yang melatih disiplin serta konsistensi belajar.
+                         Saya telah mengerjakan beberapa proyek web design dan web app berbasis HTML, CSS, dan JavaScript.
+                         Bagi saya, standar tinggi adalah keharusan—bukan sekadar target.
+                    </p>
+                    <p>
+                        Saat ini saya fokus mempertajam arsitektur frontend dan membangun aplikasi web yang cepat, responsif, serta terstruktur.
+                         Tujuan saya jelas: menjadi developer yang tidak sekadar bisa menulis kode, tapi mampu merancang sistem digital yang berdampak nyata.
+                    </p>
+
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <h4>6+</h4>
+                            <p>Project Selesai</p>
+                        </div>
+                        <div class="metric-card">
+                            <h4>1,5+ Thn</h4>
+                            <p>Belajar Coding</p>
+                        </div>
+                        <div class="metric-card">
+                            <h4>5</h4>
+                            <p>Keahlian Utama</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer id="footer" class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#home" class="brand">Muhammad<span>/</span>folio</a>
+                <p class="footer-note">Terbuka untuk diskusi proyek, kolaborasi, atau peluang belajar.</p>
+                <a href="mailto:muhammadmadstrike@gmail.com" class="mail-link">
+                    <i class="fas fa-envelope"></i> muhammadmadstrike@gmail.com
+                </a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Muhammad Zayn. Seluruh hak cipta dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL PREVIEW VIDEO / KONTEN PROJECT -->
+    <div class="project-modal" id="projectModal" hidden>
+        <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
+        <div class="project-modal-box" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+            <div class="project-modal-head">
+                <h3 id="projectModalTitle">Preview Project</h3>
+                <button type="button" class="project-modal-close" id="closeProjectModal" aria-label="Tutup Preview">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="project-modal-body" id="projectModalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
